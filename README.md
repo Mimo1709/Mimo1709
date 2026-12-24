@@ -1,7 +1,7 @@
 <img src="banner.gif" width="100%" alt="Mohamed Erraji, computer science student. Pixel art of Marseille at night.">
-<br><br>
+<br>
 
-<img src="me.gif" align="left" width="190" hspace="18" alt="Pixel art of Mohamed throwing and catching a ball">
+<img src="me.gif" align="left" width="210" alt="Pixel art of Mohamed throwing and catching a ball">
 
 ### Hi, I'm Mohamed!
 

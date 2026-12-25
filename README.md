@@ -14,7 +14,7 @@ I like to understand how things work by rebuilding them myself. So far that has 
 
 <br clear="left">
 
-<a href="https://mohamed-erraji.github.io/"><img src="portfolio.gif" width="100%" alt="My portfolio: a dark room and a case to solve. The case is me. Click to enter."></a>
+<a href="https://mohamed-erraji.github.io/"><img src="portfolio.gif" width="100%" alt="My portfolio, two ways in: follow a red thread, or solve a case in a dark room. Both lead to me. Click to enter."></a>
 
 <br>
 

@@ -14,6 +14,10 @@ I like to understand how things work by rebuilding them myself. So far that has 
 
 <br clear="left">
 
+<a href="https://mohamed-erraji.github.io/"><img src="portfolio.gif" width="100%" alt="My portfolio: a dark room and a case to solve. The case is me. Click to enter."></a>
+
+<br>
+
 <img src="title_projects.gif" width="100%" alt="Projects">
 <p align="center">
   <a href="https://github.com/Mimo1709/R-Type"><img src="card_rtype.gif" width="32%" alt="R-Type: an online co-op shooter and its own game engine, in C++"></a>
